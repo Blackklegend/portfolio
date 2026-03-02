@@ -1,0 +1,167 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 7.5%;
+    --foreground: 0 0% 99.2%;
+    --card: 0 0% 7.5%;
+    --card-foreground: 0 0% 99.2%;
+    --popover: 0 0% 7.5%;
+    --popover-foreground: 0 0% 99.2%;
+    --primary: 0 0% 99.2%;
+    --primary-foreground: 0 0% 7.5%;
+    --secondary: 0 0% 12%;
+    --secondary-foreground: 0 0% 99.2%;
+    --muted: 0 0% 12%;
+    --muted-foreground: 0 0% 73.3%;
+    --accent: 0 0% 12%;
+    --accent-foreground: 0 0% 99.2%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 0 0% 20%;
+    --input: 0 0% 20%;
+    --ring: 0 0% 99.2%;
+    --radius: 0.625rem;
+    --sidebar-background: 0 0% 7.5%;
+    --sidebar-foreground: 0 0% 99.2%;
+    --sidebar-primary: 0 0% 99.2%;
+    --sidebar-primary-foreground: 0 0% 7.5%;
+    --sidebar-accent: 0 0% 12%;
+    --sidebar-accent-foreground: 0 0% 99.2%;
+    --sidebar-border: 0 0% 20%;
+    --sidebar-ring: 0 0% 99.2%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    @apply bg-portfolio-black text-portfolio-white font-body antialiased;
+    overflow-x: hidden;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading font-bold tracking-tight-heading uppercase;
+  }
+  
+  ::selection {
+    @apply bg-portfolio-white text-portfolio-black;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center px-8 py-4 bg-portfolio-black text-portfolio-white border border-white/20 rounded-pill font-body font-semibold text-sm uppercase tracking-wide transition-all duration-400;
+  }
+  
+  .btn-primary:hover {
+    @apply bg-portfolio-white text-portfolio-black scale-[1.02];
+  }
+  
+  .btn-secondary {
+    @apply inline-flex items-center justify-center px-8 py-4 bg-portfolio-white text-portfolio-black border border-black/20 rounded-pill font-body font-semibold text-sm uppercase tracking-wide transition-all duration-400;
+  }
+  
+  .btn-secondary:hover {
+    @apply bg-portfolio-black text-portfolio-white scale-[1.02];
+  }
+  
+  .section-dark {
+    @apply bg-portfolio-black text-portfolio-white;
+  }
+  
+  .section-light {
+    @apply bg-portfolio-white text-portfolio-black;
+  }
+  
+  .text-gradient {
+    @apply bg-gradient-to-r from-portfolio-white to-portfolio-text bg-clip-text text-transparent;
+  }
+  
+  .card-dark {
+    @apply bg-white/[0.03] border border-white/10 rounded-xl p-6 transition-all duration-500;
+  }
+  
+  .card-dark:hover {
+    @apply border-white/30 -translate-y-1;
+  }
+  
+  .link-underline {
+    @apply relative;
+  }
+  
+  .link-underline::after {
+    content: '';
+    @apply absolute bottom-0 left-0 w-0 h-[1px] bg-current transition-all duration-300;
+  }
+  
+  .link-underline:hover::after {
+    @apply w-full;
+  }
+}
+
+@layer utilities {
+  .duration-400 {
+    transition-duration: 400ms;
+  }
+  
+  .duration-500 {
+    transition-duration: 500ms;
+  }
+  
+  .duration-800 {
+    transition-duration: 800ms;
+  }
+  
+  .ease-out-expo {
+    transition-timing-function: cubic-bezier(0.19, 1, 0.22, 1);
+  }
+  
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #131313;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #333;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #444;
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  
+  html {
+    scroll-behavior: auto;
+  }
+}
