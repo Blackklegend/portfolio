@@ -1,3 +1,4 @@
+import { Analytics } from '@vercel/analytics/react';
 import { I18nProvider } from '@/lib/i18n';
 import { Navigation } from '@/components/Navigation';
 import { Hero } from '@/sections/Hero';
@@ -25,6 +26,7 @@ function App() {
           <Contact />
         </main>
         <Footer />
+        <Analytics />
       </div>
     </I18nProvider>
   );
