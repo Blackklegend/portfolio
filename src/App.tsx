@@ -9,6 +9,7 @@ import { Projects } from '@/sections/Projects';
 import { GitHub } from '@/sections/GitHub';
 import { Contact } from '@/sections/Contact';
 import { Footer } from '@/sections/Footer';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 import './App.css';
 
 function App() {
@@ -28,6 +29,7 @@ function App() {
         <Footer />
         <Analytics />
       </div>
+      <SpeedInsights />
     </I18nProvider>
   );
 }
