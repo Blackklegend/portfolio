@@ -53,9 +53,9 @@ export function Experience() {
   // Get period display based on language
   const getPeriod = (index: number) => {
     const periods: Record<typeof language, string[]> = {
-      en: ['Nov 2024 - Present', 'Jan 2022 - Dec 2024', 'Jun 2023 - Nov 2023', 'Feb 2022 - Feb 2023'],
-      pt: ['Nov 2024 - Atual', 'Jan 2022 - Dez 2024', 'Jun 2023 - Nov 2023', 'Fev 2022 - Fev 2023'],
-      es: ['Nov 2024 - Actual', 'Ene 2022 - Dic 2024', 'Jun 2023 - Nov 2023', 'Feb 2022 - Feb 2023'],
+      en: ['Nov 2024 - April 2026', 'Jan 2022 - Dec 2024', 'Jun 2023 - Nov 2023', 'Feb 2022 - Feb 2023'],
+      pt: ['Nov 2024 - Abril 2026', 'Jan 2022 - Dez 2024', 'Jun 2023 - Nov 2023', 'Fev 2022 - Fev 2023'],
+      es: ['Nov 2024 - Abril 2026', 'Ene 2022 - Dic 2024', 'Jun 2023 - Nov 2023', 'Feb 2022 - Feb 2023'],
     };
     return periods[language][index];
   };
